@@ -1,22 +1,26 @@
-🔭 Innovating in iOS Development
-I am an independent iOS developer, dedicated to crafting innovative applications that prioritize user-centric design and seamless functionality. My passion lies in creating intuitive, high-performance apps that enhance user experiences.
+# Sadegh Bardouei
 
-🌱 Mastering Advanced Swift
-I am continuously expanding my expertise by delving into Advanced Swift, refining my coding skills to build more robust, efficient, and scalable applications.
+**iOS Engineer · Tehran, Iran**
 
-👯 Open to Collaboration
-I am eager to collaborate with high-tech companies to contribute my skills in developing next-generation mobile applications that push industry boundaries and set new standards in user experience.
+I build iOS apps for video playback, real-time calls, and on-device processing. My work spans eight years in software development, from healthcare apps to telepresence robots.
 
-💬 Let's Talk Tech
-I enjoy discussing Swift, iOS development, and system architecture—whether it’s best practices, optimization techniques, or designing scalable solutions. Let’s explore the intricacies of building powerful and intuitive apps together.
+At Namava, I managed a five-person iOS team and worked on playback, downloads, and offline viewing for an app used by 300,000 people. At Feedar, I designed the architecture connecting operators and robots, implemented WebRTC calls, and built an iPhone app for scanning rooms with LiDAR.
 
-📫 Get in Touch
-You can reach me via email at sadegh.bardouei@gmail.com or explore my projects on my personal website. I’d love to connect and discuss potential collaborations!
+## Selected work
 
-⚡ A Little Fun Fact
-I have a knack for transforming ideas into elegant, efficient, and impactful solutions—one line of code at a time. Let’s team up and turn ambitious concepts into reality! 🚀
+### [I2TOCR](https://github.com/i2tOCR/i2tocr-iOS)
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sadegh-bardouei/)
-[![GitHub Badge](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/bardouei)
-[![Website Badge](https://img.shields.io/badge/-Website-000000?style=flat&logo=google-chrome&logoColor=white)](https://bardouei.github.io)
-[![Email Badge](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sadegh.bardouei@gmail.com)
+The iOS app reads text on the device with Apple Vision and keeps scan history in SwiftData. The free web app lets you choose between processing an image in your browser and sending it to the OCR service.
+
+[Try the web app](https://217.179.5.30/i2t/) · [Web source](https://github.com/i2tOCR/i2tocr-Web) · [OCR service](https://github.com/i2tOCR/i2tocr-OCR)
+
+### [Modular TCA App](https://github.com/bardouei/TCA-architecture-modular)
+
+A SwiftUI app and an App Clip built with eight Swift packages. The [catalog tests](https://github.com/bardouei/TCA-architecture-modular/blob/main/Packages/AppFeature/Tests/AppFeatureTests/Features/Catalog/CatalogFeatureTests.swift) show how I use a controllable clock to verify that typing a new query cancels an earlier search.
+
+## Writing
+
+- [Designing a modular iOS app with TCA](https://medium.com/@sadegh.bardouei/building-a-scalable-ios-application-with-the-composable-architecture-tca-and-modular-design-cad98ab99865)
+- [Building an iOS CI/CD pipeline with GitHub Actions and Fastlane](https://medium.com/@sadegh.bardouei/building-a-production-ready-ios-ci-cd-pipeline-with-github-actions-fastlane-swiftlint-and-test-3799f1b9dbb6)
+
+[Portfolio and résumé](https://bardouei.space/) · [LinkedIn](https://www.linkedin.com/in/sadegh-bardouei/) · [Medium](https://medium.com/@sadegh.bardouei)
