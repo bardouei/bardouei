@@ -2,9 +2,14 @@
 
 **iOS Engineer · Tehran, Iran**
 
-I build iOS apps for video playback, real-time calls, and on-device processing. My work spans eight years in software development, from healthcare apps to telepresence robots.
+I build iOS and macOS apps for video playback, real-time calls, indoor mapping, and on-device processing. My work spans eight years in software development, from healthcare apps to telepresence robots.
 
-At Namava, I managed a five-person iOS team and worked on playback, downloads, and offline viewing for an app used by 300,000 people. At Feedar, I designed the architecture connecting operators and robots, implemented WebRTC calls, and built an iPhone app for scanning rooms with LiDAR.
+At Namava, I managed a five-person iOS team and worked on playback, downloads, and offline viewing for an app used by 300,000 people.
+
+At Feedar, I designed the architecture connecting operators and robots and implemented WebRTC calls. I built two apps that share Swift packages for map geometry and networking.
+
+- **Feedar Scan** uses SwiftUI, TCA, RoomPlan, and LiDAR to capture and upload 3D floor plans from an iPhone.
+- **Feedar Map Studio** lets operators compare 3D scans, measure distances on floor plans, and set robot waypoints. I built the macOS app with SwiftUI, TCA, AppKit, and SceneKit.
 
 ## Selected work
 
