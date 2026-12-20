@@ -21,6 +21,10 @@ A SwiftUI app and an App Clip built with eight Swift packages. The [five shared 
 
 [Package coverage](https://github.com/bardouei/TCA-architecture-modular/blob/main/COVERAGE.md) · [Try two typing speeds](https://bardouei.space/notes/modular-tca/)
 
+### [MeinZahn for iOS](https://bardouei.space/meinzahn/en/)
+
+I built an offline SwiftUI app that guides families through brushing, flossing and rinsing. Each profile has its own calendar and reminders. A session that starts before midnight and ends the next day still counts toward the day it began. I covered that behavior with XCTest.
+
 ### [I2TOCR](https://github.com/i2tOCR/i2tocr-iOS)
 
 The SwiftUI app can read text on the device with Apple Vision and keep scan history in SwiftData. The free web app lets you choose between processing an image in your browser and sending it to the OCR service.
