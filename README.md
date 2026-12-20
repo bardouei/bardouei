@@ -9,8 +9,8 @@ I build iOS and macOS apps with Swift and SwiftUI. I keep business rules indepen
 ## Tools and technologies
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,apple,py,git,githubactions,docker&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=swift,apple,py,git,githubactions,docker&amp;theme=light" alt="Swift, Apple platforms, Python, Git, GitHub Actions and Docker" width="300">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Capple%2Cpy%2Cgit%2Cgithubactions%2Cdocker&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=swift%2Capple%2Cpy%2Cgit%2Cgithubactions%2Cdocker&amp;theme=light" alt="Swift, Apple platforms, Python, Git, GitHub Actions and Docker" width="300">
 </picture>
 
 ## Writing on Medium
