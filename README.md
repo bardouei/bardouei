@@ -4,7 +4,7 @@ I build iOS and macOS apps with Swift and SwiftUI. I keep business rules indepen
 
 [![A SwiftUI search request travels through the domain layer to storage. The results return to update the view.](assets/architecture.svg)](https://bardouei.space/story/)
 
-[Explore the interactive iOS story](https://bardouei.space/story/) · [Architecture notes](https://bardouei.space/notes/)
+[Interactive iOS story](https://bardouei.space/story/) · [Architecture notes](https://bardouei.space/notes/)
 
 ## Tools and technologies
 

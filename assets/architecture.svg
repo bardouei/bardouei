@@ -54,6 +54,7 @@
     .outbound, .inbound { stroke-width: 4; stroke-linecap: round; stroke-dasharray: 2 108; stroke-dashoffset: -14 }
     .outbound { stroke: #87ccff }
     .inbound { stroke: #74ffe2; stroke-dashoffset: -15 }
+    @media (max-width: 500px) { text { font-size: 32px } }
     @media (prefers-reduced-motion: no-preference) {
       .outbound { animation: request 6s linear infinite }
       .inbound { animation: reply 6s linear infinite }
