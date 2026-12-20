@@ -2,7 +2,9 @@
 
 **iOS Engineer · Tehran, Iran**
 
-I build iOS and macOS apps for video playback, real-time calls, indoor mapping, and on-device processing. My work spans eight years in software development, from healthcare apps to telepresence robots.
+[Explore the interactive iOS story](https://bardouei.space/story/) · [Résumé (PDF)](https://bardouei.space/Mohammad-Sadegh-Bardouei-Software-Engineer.pdf) · [Swift tests](https://github.com/bardouei/TCA-architecture-modular/blob/main/Packages/AppFeature/Tests/AppFeatureTests/Features/Catalog/CatalogFeatureTests.swift)
+
+I build iOS and macOS apps for video playback, real-time calls, indoor mapping, and on-device processing. I’ve spent over eight years building software, from healthcare apps to telepresence robots.
 
 At Namava, I managed a five-person iOS team and worked on playback, downloads, and offline viewing for an app used by 300,000 people.
 
@@ -13,19 +15,21 @@ At Feedar, I designed the architecture connecting operators and robots and imple
 
 ## Selected work
 
-### [I2TOCR](https://github.com/i2tOCR/i2tocr-iOS)
-
-The iOS app reads text on the device with Apple Vision and keeps scan history in SwiftData. The free web app lets you choose between processing an image in your browser and sending it to the OCR service.
-
-[Try the web app](https://217.179.5.30/i2t/) · [Web source](https://github.com/i2tOCR/i2tocr-Web) · [OCR service](https://github.com/i2tOCR/i2tocr-OCR)
-
 ### [Modular TCA App](https://github.com/bardouei/TCA-architecture-modular)
 
-A SwiftUI app and an App Clip built with eight Swift packages. The [catalog tests](https://github.com/bardouei/TCA-architecture-modular/blob/main/Packages/AppFeature/Tests/AppFeatureTests/Features/Catalog/CatalogFeatureTests.swift) show how I use a controllable clock to verify that typing a new query cancels an earlier search.
+A SwiftUI app and an App Clip built with eight Swift packages. The [five shared packages](https://github.com/bardouei/TCA-architecture-modular/tree/main/Packages) and the design system work without TCA. I use TCA in the two feature packages to coordinate state and effects. The [catalog tests](https://github.com/bardouei/TCA-architecture-modular/blob/main/Packages/AppFeature/Tests/AppFeatureTests/Features/Catalog/CatalogFeatureTests.swift) show how I use a controllable clock to verify that typing a new query cancels an earlier search.
+
+[Package coverage](https://github.com/bardouei/TCA-architecture-modular/blob/main/COVERAGE.md) · [Try two typing speeds](https://bardouei.space/notes/modular-tca/)
+
+### [I2TOCR](https://github.com/i2tOCR/i2tocr-iOS)
+
+The SwiftUI app can read text on the device with Apple Vision and keep scan history in SwiftData. The free web app lets you choose between processing an image in your browser and sending it to the OCR service.
+
+[Try the web app](https://bardouei.space/i2t/) · [Web source](https://github.com/i2tOCR/i2tocr-Web) · [OCR service](https://github.com/i2tOCR/i2tocr-OCR)
 
 ## Writing
 
 - [Designing a modular iOS app with TCA](https://medium.com/@sadegh.bardouei/building-a-scalable-ios-application-with-the-composable-architecture-tca-and-modular-design-cad98ab99865)
-- [Building an iOS CI/CD pipeline with GitHub Actions and Fastlane](https://medium.com/@sadegh.bardouei/building-a-production-ready-ios-ci-cd-pipeline-with-github-actions-fastlane-swiftlint-and-test-3799f1b9dbb6)
+- [Building an iOS CI/CD pipeline with GitHub Actions and Fastlane](https://medium.com/@sadegh.bardouei/building-a-production-ready-ios-ci-cd-pipeline-with-github-actions-fastlane-swiftlint-and-test-3799f1b9dbb6) · [Run the Reader coverage check](examples/Reader/)
 
-[Portfolio and résumé](https://bardouei.space/) · [LinkedIn](https://www.linkedin.com/in/sadegh-bardouei/) · [Medium](https://medium.com/@sadegh.bardouei)
+[Portfolio](https://bardouei.space/) · [LinkedIn](https://www.linkedin.com/in/sadegh-bardouei/) · [Medium](https://medium.com/@sadegh.bardouei)
