@@ -1,0 +1,81 @@
+name: Profile 3D calendar
+
+on:
+  pull_request:
+    paths:
+      - .github/calendar.json
+      - .github/workflows/profile-3d.yml
+      - README.md
+  push:
+    branches: [main]
+    paths:
+      - .github/calendar.json
+      - .github/workflows/profile-3d.yml
+      - README.md
+  schedule:
+    - cron: '23 1 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/calendar.json
+      - name: Check both calendar themes
+        run: |
+          for theme in light dark; do
+            svg="profile-3d-contrib/calendar-$theme.svg"
+            grep -q 'class="cont-top-' "$svg"
+            grep -q '>contributions<' "$svg"
+          done
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: calendar
+          path: profile-3d-contrib/calendar-*.svg
+          if-no-files-found: error
+          retention-days: 2
+
+  publish:
+    needs: render
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency: profile-3d-assets
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: calendar
+          path: output
+      # Keep generated SVGs separate from the source branch and its history.
+      - name: Update the two generated images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git init -q -b profile-3d images
+          cd images
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if git ls-remote --exit-code origin refs/heads/profile-3d; then
+            git fetch --depth=1 origin profile-3d
+            git merge --ff-only FETCH_HEAD
+          fi
+          cp ../output/calendar-{light,dark}.svg .
+          git add calendar-{light,dark}.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m 'Refresh the contribution calendar'
+            git push origin HEAD:refs/heads/profile-3d
+          fi

@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 306" width="960" height="306" role="img" aria-labelledby="title description">
+  <title id="title">From a search to a result</title>
+  <desc id="description">SwiftUI sends a query to the domain layer. It requests matching records from storage and returns results to the view.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1">
+      <stop stop-color="#081120"/><stop offset=".5" stop-color="#0b1930"/><stop offset="1" stop-color="#071724"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#2388ff" stop-opacity=".36"/><stop offset="1" stop-color="#2388ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#87c2fc" opacity=".16"/>
+    </pattern>
+    <linearGradient id="edge">
+      <stop stop-color="#3d7ffc"/><stop offset=".5" stop-color="#97dfff"/><stop offset="1" stop-color="#5a9cff"/>
+    </linearGradient>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#3166c9"/><stop offset=".56" stop-color="#163b78"/><stop offset="1" stop-color="#112949"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".28" y2="1">
+      <stop stop-color="#24426b"/><stop offset="1" stop-color="#0b192c"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#1b5066"/><stop offset=".3" stop-color="#123750"/><stop offset=".74" stop-color="#0c253e"/><stop offset="1" stop-color="#125461"/>
+    </linearGradient>
+    <linearGradient id="disk" x2=".3" y2="1">
+      <stop stop-color="#338d95"/><stop offset="1" stop-color="#123751"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-70%" width="220%" height="240%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <path id="request" pathLength="100" d="M197 111H259Q265 111 271 106L306 77Q312 72 319 72H641Q648 72 654 77L689 106Q695 111 701 111H751"/>
+    <path id="reply" pathLength="100" d="M751 163H701Q695 163 689 168L654 197Q648 202 641 202H319Q312 202 306 197L271 168Q265 163 259 163H197"/>
+    <g id="row">
+      <rect width="80" height="26" rx="6" fill="#25466a"/>
+      <rect x="6" y="6" width="14" height="14" rx="4" fill="currentColor"/>
+      <path d="M27 10H67M27 16H52" stroke="#cfecff" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <path id="plate" d="M-89 -5L-11 -42Q0 -47 11 -42L89 -5Q100 0 89 6L11 43Q0 48 -11 43L-89 6Q-100 0 -89 -5Z"/>
+    <g id="module" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M-94 0V10Q-94 14 -89 16L-11 53Q0 58 11 53L89 16Q94 14 94 10V0" fill="#102951" stroke="#447ac7"/>
+      <use xlink:href="#plate" fill="url(#surface)" stroke="url(#edge)"/>
+      <use xlink:href="#plate" fill="none" stroke="#8ac4ff" stroke-width="1.2" stroke-opacity=".35" transform="scale(.86)"/>
+      <path d="M-78 16l13 6m5 2 4 2" stroke="#94d5ff" stroke-linecap="round"/>
+    </g>
+    <g id="drive" stroke-width="1.6">
+      <path d="M-65 0V30a65 22 0 0 0 130 0V0" fill="url(#metal)" stroke="#4bc5c8"/>
+      <ellipse rx="65" ry="22" fill="url(#disk)" stroke="#76e3d4"/>
+      <path d="M-56 26q6 4 16 7" stroke="#a1fff1" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="42" cy="33" r="2" fill="#83d7ca"/><circle cx="51" cy="29" r="2" fill="#75fff0"/>
+    </g>
+  </defs>
+  <style>
+    .outbound, .inbound { stroke-width: 4; stroke-linecap: round; stroke-dasharray: 2 108; stroke-dashoffset: -14 }
+    .outbound { stroke: #87ccff }
+    .inbound { stroke: #74ffe2; stroke-dashoffset: -15 }
+    @media (max-width: 500px) { text { font-size: 32px } }
+    @media (prefers-reduced-motion: no-preference) {
+      .outbound { animation: request 6s linear infinite }
+      .inbound { animation: reply 6s linear infinite }
+      .query { animation: pulse 6s ease-out infinite }
+      .logic { animation: compute 6s ease-in-out infinite }
+      .read { animation: read 6s ease-in-out infinite }
+      .rows { animation: update 6s ease-in-out infinite }
+    }
+    @keyframes request {
+      0%, 6% { stroke-dashoffset: 3 }
+      39%, 100% { stroke-dashoffset: -101 }
+    }
+    @keyframes reply {
+      0%, 48% { stroke-dashoffset: 3 }
+      81%, 100% { stroke-dashoffset: -101 }
+    }
+    @keyframes pulse {
+      0%, 16%, 100% { opacity: 0 }
+      6% { opacity: 1 }
+    }
+    @keyframes compute {
+      0%, 14%, 32%, 56%, 74%, 100% { transform: translateY(0) }
+      23%, 65% { transform: translateY(-12px) }
+    }
+    @keyframes read {
+      0%, 34%, 56%, 100% { opacity: .15; transform: scale(.85) }
+      44% { opacity: 1; transform: scale(1.09) }
+    }
+    @keyframes update {
+      0%, 7%, 88%, 100% { opacity: 1; transform: translateY(0) }
+      14%, 78% { opacity: .26; transform: translateY(5px) }
+    }
+  </style>
+
+  <rect width="960" height="306" rx="19" fill="url(#sky)"/>
+  <rect width="960" height="306" rx="19" fill="url(#grid)"/>
+  <ellipse cx="480" cy="133" rx="240" ry="168" fill="url(#aura)"/>
+  <g stroke="#6891b8" fill="none" opacity=".55" stroke-linecap="round">
+    <path d="M22 35V22H35M925 22H938V35M938 271V284H925M35 284H22V271"/>
+    <path d="M76 220l80 20 80-20m165 0 79 20 79-20m165 0 80 20 80-20" stroke-dasharray="2 6"/>
+  </g>
+
+  <!-- The blue query and mint result follow separate tracks. -->
+  <g fill="none" stroke-width="1.8">
+    <use xlink:href="#request" stroke="#356798"/>
+    <use xlink:href="#reply" stroke="#287671"/>
+    <path d="M343 66l8 6-8 6m266-12 8 6-8 6" stroke="#90cfff"/>
+    <path d="M617 196l-8 6 8 6m-266-12-8 6 8 6" stroke="#7ee8d7"/>
+    <g filter="url(#glow)">
+      <use xlink:href="#request" class="outbound"/><use xlink:href="#reply" class="inbound"/>
+    </g>
+    <use xlink:href="#request" class="outbound"/>
+    <use xlink:href="#reply" class="inbound"/>
+  </g>
+
+  <!-- SwiftUI search view -->
+  <g transform="matrix(.99 -.12 .06 1 98 43)">
+    <rect x="-5" y="2" width="106" height="188" rx="21" fill="#183d69" stroke="#5786ba" stroke-width="1.5"/>
+    <rect width="106" height="188" rx="20" fill="#061323" stroke="url(#edge)" stroke-width="2"/>
+    <rect x="5" y="5" width="96" height="178" rx="16" fill="url(#glass)"/>
+    <rect x="35" y="10" width="36" height="8" rx="4" fill="#071325"/>
+    <circle cx="64" cy="14" r="1.6" fill="#23467b"/>
+    <rect x="13" y="30" width="80" height="23" rx="9" stroke="#699bd5" fill="#142e52"/>
+    <g fill="none" stroke="#bce2ff" stroke-width="2" stroke-linecap="round">
+      <circle cx="25" cy="40" r="4.3"/>
+      <path d="M28 43l4 4m8-6h25"/>
+    </g>
+    <path d="M70 36v10" stroke="#76cbff" stroke-width="2"/>
+    <rect x="12" y="29" width="82" height="25" rx="10" class="query" fill="none" stroke="#7cdaff" stroke-width="2.5"/>
+    <g class="rows">
+      <use xlink:href="#row" x="13" y="65" color="#69b7ff"/>
+      <use xlink:href="#row" x="13" y="98" color="#7fead7"/>
+      <use xlink:href="#row" x="13" y="131" color="#7c91ff"/>
+    </g>
+    <path d="M37 175H69" stroke="#b4cbe0" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- The domain layer processes both the query and its result. -->
+  <g transform="translate(480 86)">
+    <use xlink:href="#module" y="84"/>
+    <use xlink:href="#module" y="42"/>
+    <g class="logic">
+      <use xlink:href="#module"/>
+      <g fill="none" stroke="#a2dcff" stroke-width="2.8" stroke-linejoin="round">
+        <path d="M-47 0L-23-12H22L47 0 22 12H-23ZM-47 0H47"/>
+      </g>
+      <g fill="#e1f4ff">
+        <circle cx="-47" r="5"/><circle cx="47" r="5"/>
+        <circle cx="-23" cy="-12" r="4"/><circle cx="22" cy="12" r="4"/>
+      </g>
+      <circle r="12" fill="#47e0ff" filter="url(#glow)"/>
+      <circle r="7" stroke="#dcfaff" stroke-width="2" fill="#4ab7f7"/>
+    </g>
+  </g>
+
+  <!-- Storage responds before the view refreshes. -->
+  <g transform="translate(804 77)">
+    <g class="read" fill="none" stroke="#6affe4" stroke-width="1.8">
+      <ellipse rx="81" ry="31"/><ellipse rx="92" ry="37" stroke-dasharray="2 5"/>
+    </g>
+    <use xlink:href="#drive" y="86"/>
+    <use xlink:href="#drive" y="43"/>
+    <use xlink:href="#drive"/>
+    <ellipse rx="50" ry="15" fill="none" stroke="#97f4e3" stroke-opacity=".5"/>
+    <ellipse rx="20" ry="6" fill="#69dfce"/><ellipse rx="10" ry="3" fill="#d2fff9"/>
+  </g>
+  <g fill="#e1edfc" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="600">
+    <text x="156" y="274">SwiftUI</text>
+    <text x="480" y="274">Domain</text>
+    <text x="804" y="274">Storage</text>
+  </g>
+</svg>
