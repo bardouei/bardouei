@@ -1,0 +1,33 @@
+name: Verify profile and Swift example
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  profile:
+    name: Profile assets
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 .github/check_profile.py
+
+  example:
+    name: SwiftLint, XCTest and coverage
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Ensure SwiftLint is available
+        run: command -v swiftlint || brew install swiftlint
+      - name: Run the macOS example and check coverage
+        run: ./examples/Reader/verify.sh
