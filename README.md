@@ -1,6 +1,6 @@
 # Sadegh Bardouei — Software Engineer
 
-I build iOS and macOS apps with Swift and use Python for computer vision. My [Python projects](https://github.com/bardouei/computer-vision-from-scratch) detect faces, track poses and identify defects in road images.
+My work spans Apple platforms and computer vision. I use Swift and SwiftUI for iOS and macOS, and Python for projects that detect faces, track movement, and identify road defects.
 
 [Interactive iOS story](https://bardouei.space/story/) · [Architecture notes](https://bardouei.space/notes/)
 
