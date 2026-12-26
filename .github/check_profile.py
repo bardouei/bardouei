@@ -4,7 +4,6 @@ import json
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
-from xml.etree import ElementTree
 
 
 class Pictures(HTMLParser):
@@ -41,7 +40,3 @@ if set(pictures.icons) != {"light", "dark"} or len(set(pictures.icons.values()))
 settings = json.loads((root / ".github/calendar.json").read_text())
 if not pictures.calendars or pictures.calendars != {s["fileName"] for s in settings}:
     raise ValueError("README calendar paths disagree with the generator")
-asset = "assets/architecture.svg"
-svg = ElementTree.parse(root / asset).getroot()
-if asset not in readme or svg.tag != "{http://www.w3.org/2000/svg}svg":
-    raise ValueError("Expected the architecture SVG in the README")

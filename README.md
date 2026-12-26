@@ -1,16 +1,18 @@
 # Sadegh Bardouei — Software Engineer
 
-I build iOS and macOS apps with Swift and SwiftUI. I keep business rules independent of views and storage so I can test them without launching the app.
-
-[![A SwiftUI search request travels through the domain layer to storage. The results return to update the view.](assets/architecture.svg)](https://bardouei.space/story/)
+I build iOS and macOS apps with Swift and use Python for computer vision. My [Python projects](https://github.com/bardouei/computer-vision-from-scratch) detect faces, track poses and identify defects in road images.
 
 [Interactive iOS story](https://bardouei.space/story/) · [Architecture notes](https://bardouei.space/notes/)
 
 ## Tools and technologies
 
+- **Computer vision:** Python, OpenCV and MediaPipe
+- **Apple development:** Swift, SwiftUI and UIKit
+- **Development tools:** Git, GitHub Actions and Docker
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Capple%2Cpy%2Cgit%2Cgithubactions%2Cdocker&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=swift%2Capple%2Cpy%2Cgit%2Cgithubactions%2Cdocker&amp;theme=light" alt="Swift, Apple platforms, Python, Git, GitHub Actions and Docker" width="300">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Copencv%2Cswift%2Capple%2Cgit%2Cgithubactions%2Cdocker&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=py%2Copencv%2Cswift%2Capple%2Cgit%2Cgithubactions%2Cdocker&amp;theme=light" alt="Python, OpenCV, Swift, Apple platforms, Git, GitHub Actions and Docker" width="330">
 </picture>
 
 ## Writing on Medium
